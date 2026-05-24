@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kleiderspenden-Portal | Kleiderbrücke e.V.</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="container navbar navbar-expand-md py-3">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <span class="logo-icon">👕</span>
+        <span class="fw-bold">Kleiderbrücke e.V.</span>
+      </a>
+
+      <div class="ms-auto">
+        <a href="#formular" class="nav-link-custom">Registrierung</a>
+        <a href="#info" class="nav-link-custom">Ablauf</a>
+        <a href="#rechtliches" class="nav-link-custom">Rechtliches</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <p class="eyebrow">Lokale Hilfe mit direktem Ziel</p>
+            <h1>Kleiderspenden einfach registrieren</h1>
+            <p class="hero-text">
+              Über dieses Portal können Kleiderspenden für aktuelle Krisengebiete angemeldet werden.
+              Die Spender:innen entscheiden selbst, ob sie die Kleidung persönlich abgeben
+              oder eine Abholung durch den Verein anfragen möchten.
+            </p>
+            <a href="#formular" class="btn btn-light btn-lg mt-2">Spende jetzt eintragen</a>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-card">
+              <h2 class="h5">So funktioniert es:</h2>
+              <ul>
+                <li>Übergabeart auswählen</li>
+                <li>Kleidungsart und Krisengebiet angeben</li>
+                <li>bei Abholung Adresse prüfen lassen</li>
+                <li>Bestätigung der Registrierung erhalten</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="info" class="container my-5">
+      <div class="row g-4 text-center">
+        <div class="col-md-4">
+          <div class="info-box">
+            <span>📦</span>
+            <h2 class="h5">Spende vorbereiten</h2>
+            <p>Kleidung sortieren und die passende Kategorie im Formular auswählen.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="info-box">
+            <span>🚚</span>
+            <h2 class="h5">Übergabe wählen</h2>
+            <p>Die Spende kann vor Ort abgegeben oder im näheren Umkreis abgeholt werden.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="info-box">
+            <span>🌍</span>
+            <h2 class="h5">Krisengebiet auswählen</h2>
+            <p>Die Spende wird einem ausgewählten aktuellen Krisengebiet zugeordnet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="formular" class="container mb-5">
+      <div class="form-wrapper">
+        <div class="form-intro">
+          <p class="eyebrow">Registrierung</p>
+          <h2>Kleiderspende anmelden</h2>
+          <p>
+            Bitte füllen Sie die Angaben vollständig aus. Bei einer Abholung wird geprüft,
+            ob die Adresse im Einzugsgebiet der Geschäftsstelle liegt.
+          </p>
+        </div>
+
+        <form id="donationForm" novalidate>
+          <div class="mb-3">
+            <label for="deliveryType" class="form-label">Art der Übergabe</label>
+            <select id="deliveryType" class="form-select" required>
+              <option value="">Bitte auswählen</option>
+              <option value="Geschäftsstelle">Übergabe an der Geschäftsstelle</option>
+              <option value="Abholung">Abholung durch Sammelfahrzeug</option>
+            </select>
+          </div>
+
+          <div id="addressFields" class="address-box d-none">
+            <h3 class="h5">Abholadresse</h3>
+
+            <div class="row">
+              <div class="col-md-12 mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" id="name" class="form-control" placeholder="z. B. Max Mustermann">
+              </div>
+
+              <div class="col-md-8 mb-3">
+                <label for="street" class="form-label">Straße</label>
+                <input type="text" id="street" class="form-control" placeholder="z. B. Musterstraße">
+              </div>
+
+              <div class="col-md-4 mb-3">
+                <label for="houseNumber" class="form-label">Hausnummer</label>
+                <input type="text" id="houseNumber" class="form-control" placeholder="12a">
+              </div>
+
+              <div class="col-md-4 mb-3">
+                <label for="zipCode" class="form-label">Postleitzahl</label>
+                <input type="text" id="zipCode" class="form-control" maxlength="5" placeholder="12345">
+              </div>
+
+              <div class="col-md-8 mb-3">
+                <label for="city" class="form-label">Ort</label>
+                <input type="text" id="city" class="form-control" placeholder="Musterstadt">
+              </div>
+            </div>
+
+            <p class="small hint-text">
+              Hinweis: Eine Abholung ist nur möglich, wenn die ersten zwei Ziffern der PLZ mit der Geschäftsstelle übereinstimmen.
+            </p>
+          </div>
+
+          <div class="mb-3">
+            <label for="clothingType" class="form-label">Art der Kleidung</label>
+            <select id="clothingType" class="form-select" required>
+              <option value="">Bitte auswählen</option>
+              <option>Jacken</option>
+              <option>Hosen</option>
+              <option>Pullover</option>
+              <option>Schuhe</option>
+              <option>Kinderkleidung</option>
+              <option>Sonstiges</option>
+            </select>
+          </div>
+
+          <div class="mb-4">
+            <label for="crisisArea" class="form-label">Krisengebiet</label>
+            <select id="crisisArea" class="form-select" required>
+              <option value="">Bitte auswählen</option>
+              <option>Ukraine</option>
+              <option>Gaza</option>
+              <option>Sudan</option>
+              <option>Syrien</option>
+              <option>Haiti</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-donation w-100">
+            Spende registrieren
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section id="confirmation" class="container mb-5 d-none">
+      <div class="confirmation-box">
+        <h2>Registrierung erfolgreich</h2>
+        <p>Vielen Dank für Ihre Unterstützung. Die folgenden Daten wurden aufgenommen:</p>
+        <div id="confirmationData"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="rechtliches" class="site-footer">
+    <div class="container text-center">
+      <p class="mb-1">&copy; 2026 Kleiderbrücke e.V.</p>
+      <p class="mb-0">Impressum | Datenschutz | Rechtliche Hinweise</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
