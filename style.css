@@ -1,0 +1,271 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #2d3436;
+  margin: 0;
+}
+
+
+/* HEADER */
+
+.site-header {
+  background: linear-gradient(90deg, #4f46e5, #6366f1);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.logo-icon {
+  font-size: 1.4rem;
+}
+
+.nav-link-custom {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  transition: opacity 0.2s ease;
+}
+
+.nav-link-custom:hover {
+  opacity: 0.8;
+}
+
+
+/* HERO */
+
+.hero-section {
+  padding: 80px 20px;
+  background:
+    linear-gradient(
+      rgba(79, 70, 229, 0.85),
+      rgba(79, 70, 229, 0.85)
+    ),
+    url("https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1200&auto=format&fit=crop");
+    
+  background-size: cover;
+  background-position: center;
+
+  color: white;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero-text {
+  font-size: 1.1rem;
+  max-width: 650px;
+  line-height: 1.7;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+  opacity: 0.9;
+  margin-bottom: 10px;
+}
+
+.hero-card {
+  background-color: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(5px);
+
+  padding: 25px;
+  border-radius: 18px;
+}
+
+.hero-card ul {
+  padding-left: 18px;
+  margin-top: 15px;
+}
+
+.hero-card li {
+  margin-bottom: 10px;
+}
+
+
+/* INFO BOXEN */
+
+.info-box {
+  background-color: white;
+  border-radius: 16px;
+  padding: 30px 20px;
+  height: 100%;
+
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+
+  transition: transform 0.2s ease;
+}
+
+.info-box:hover {
+  transform: translateY(-4px);
+}
+
+.info-box span {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.info-box p {
+  margin-top: 10px;
+  color: #636e72;
+}
+
+
+/* FORMULAR */
+
+.form-wrapper {
+  max-width: 850px;
+  margin: 0 auto;
+
+  background-color: white;
+
+  padding: 40px;
+  border-radius: 20px;
+
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.08);
+}
+
+.form-intro {
+  margin-bottom: 30px;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.form-control,
+.form-select {
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  box-shadow: none;
+  border-color: #6366f1;
+}
+
+.address-box {
+  background-color: #f8fafc;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.hint-text {
+  color: #636e72;
+}
+
+
+/* BUTTON */
+
+.btn-donation {
+  background-color: #4f46e5;
+  color: white;
+
+  border: none;
+  padding: 14px;
+
+  border-radius: 10px;
+
+  font-weight: bold;
+
+  transition: background-color 0.2s ease;
+}
+
+.btn-donation:hover {
+  background-color: #4338ca;
+  color: white;
+}
+
+
+/* BESTÄTIGUNG */
+
+.confirmation-box {
+  background-color: white;
+
+  padding: 35px;
+  border-radius: 18px;
+
+  max-width: 850px;
+  margin: 0 auto;
+
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.08);
+}
+
+.confirmation-entry {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 12px 0;
+
+  border-bottom: 1px solid #ececec;
+}
+
+
+/* FOOTER */
+
+.site-footer {
+  background-color: #1f2937;
+  color: white;
+
+  padding: 30px 20px;
+  margin-top: 70px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .hero-section {
+    padding: 60px 20px;
+  }
+
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .form-wrapper {
+    padding: 25px;
+  }
+
+  .confirmation-entry {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .nav-link-custom {
+    margin-left: 10px;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 576px) {
+
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .hero-section h1 {
+    font-size: 1.9rem;
+  }
+
+  .hero-text {
+    font-size: 1rem;
+  }
+
+  .hero-card {
+    margin-top: 20px;
+  }
+}
